@@ -1,6 +1,8 @@
 # makefun-turn-based-tactics-game
 
 [![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/zycy070111/makefun-turn-based-tactics-game/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/zycy070111/makefun-turn-based-tactics-game/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 **Banner of the Ember Vale** — an original turn-based tactics game that plays offline in a desktop browser from static files, with keyboard and mouse. Five named heroes — Mira the Dawnblade, Tovin the Longbow (range 2–3, cannot shoot adjacent foes), Sable the Ember Sage, Pell the Lantern Cleric who heals at range, and Wren the fast, crit-happy Thorn Scout — carry their banner against the Ashen Host across three hand-built 12×9 grid chapters: the Ford of Bells, the Pinewood Ambush, and the Ember Fort, where the crowned Vale Warden waits. Every hero acts once per player phase in any order, then the whole enemy force answers: the AI scores every reachable tile and target by expected damage, kill value, terrain shelter and counterattack risk, finishes the wounded, hunts your cleric, and keeps its ranged units at firing distance.
 
